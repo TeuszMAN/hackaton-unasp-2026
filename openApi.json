@@ -10,8 +10,8 @@
   },
   "servers": [
     {
-      "url": "http://192.241.151.209:8000",
-      "description": "Servidor via VPS"
+      "url": "http://localhost:8000",
+      "description": "Servidor local"
     }
   ],
   "paths": {

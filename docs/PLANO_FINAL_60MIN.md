@@ -158,7 +158,7 @@ Fluxo:
 > Trabalhe em paralelo. Mateus + Vitor + Gabriel + Lais cada um numa frente.
 
 ### ⏱ 0–10 min — Validação rápida
-- [ ] `curl http://192.241.151.209:8000/health` deve retornar `{ok}`.
+- [ ] `curl "http://<seu-servidor>:8000/health"` deve retornar `{ok}`.
 - [ ] Abrir `/painel` e rodar `seed-voluntarios-exemplo` no Swagger.
 - [ ] Conferir que `justificativa` nunca volta `null` (já testado no `CHANGELOG_2026-04-27.md`).
 - [ ] Conferir que `script-index.js` está consumindo `window.MATCHHELP_API`.
@@ -221,7 +221,7 @@ Fluxo:
 
 ## 8. Checklist final antes de entrar no palco
 
-- [ ] `/health` retorna 200 (`curl -fsS http://192.241.151.209:8000/health`).
+- [ ] `/health` retorna 200 (`curl -fsS "http://<seu-servidor>:8000/health"`).
 - [ ] `/painel` abre e mostra badge ONLINE.
 - [ ] Seed dos 15 voluntários está aplicado.
 - [ ] Os 4 sub-agentes do Orchestrate respondem ao Maestro.

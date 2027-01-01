@@ -1,8 +1,8 @@
 // URL base resolvida em api-config.js (window.MATCHHELP_API).
-// Ordem: localStorage → <meta> → window.location.origin → fallback VPS.
+// Ordem: localStorage → <meta> → window.location.origin → API local.
 const API_BASE_URL =
   (typeof window !== "undefined" && window.MATCHHELP_API) ||
-  "http://192.241.151.209:8000";
+  "http://localhost:8000";
 document.getElementById("api-url-text").innerText = API_BASE_URL;
 
 async function fetchDados() {

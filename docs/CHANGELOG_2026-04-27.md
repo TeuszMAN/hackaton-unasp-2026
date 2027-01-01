@@ -17,7 +17,7 @@
 1. `localStorage["matchhelp_api"]` (override manual via DevTools)
 2. `<meta name="matchhelp-api">` (futuro: injeção pelo backend)
 3. `window.location.origin` (caso ideal — FastAPI servindo o HTML)
-4. Fallback `http://192.241.151.209:8000` (a VPS de produção)
+4. Fallback `http://<seu-servidor>:8000` (a VPS de produção)
 
 `script-index.js` agora consome `window.MATCHHELP_API` em vez de uma constante.
 
@@ -137,7 +137,7 @@ Histórico das mudanças desta sprint final, para defesa em arguição.
 Após o auto-deploy concluir (~30s pós-merge em `main`):
 
 ```bash
-export API=http://192.241.151.209:8000
+export API="http://<seu-servidor>:8000"
 
 # 1. health
 curl -fsS $API/health | jq .
@@ -157,7 +157,7 @@ curl -s -X POST $API/api/v1/vinculos \
 
 `just` deve sempre vir preenchido — nunca `null`.
 
-E o painel: abrir `http://192.241.151.209:8000/painel`, conferir que o footer mostra `ENDPOINT: http://192.241.151.209:8000` (e não `https://...ngrok-free.dev`).
+E o painel: abrir `http://<seu-servidor>:8000/painel`, conferir que o footer mostra `ENDPOINT: http://<seu-servidor>:8000` (e não `https://...ngrok-free.dev`).
 
 ---
 

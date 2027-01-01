@@ -24,7 +24,7 @@ Vá em **Settings → Secrets and variables → Actions → New repository secre
 
 | Secret | Valor | Obrigatório |
 |---|---|---|
-| `VPS_HOST` | `192.241.151.209` | sim |
+| `VPS_HOST` | IP ou domínio do seu servidor | sim |
 | `VPS_USER` | `root` | sim |
 | `VPS_PASSWORD` | senha do `root` | sim |
 | `VPS_PORT` | porta SSH (default `22`) | só se for diferente |
@@ -68,7 +68,7 @@ git remote set-url origin https://github.com/TeuszMAN/hackaton-unasp-2026.git
 1. Configurar os secrets acima.
 2. Commit + push qualquer alteração no `main` (ou abrir **Actions → Deploy to VPS → Run workflow**).
 3. Acompanhar a execução em **Actions**. Os logs mostram `git pull`, `docker compose build` e o health check.
-4. Validar que a API respondeu: `curl http://192.241.151.209:8000/health`.
+4. Validar que a API respondeu: `curl "http://<seu-servidor>:8000/health"`.
 
 ---
 
