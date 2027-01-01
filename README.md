@@ -5,10 +5,7 @@
 
 API de orquestração que conecta **instituições em situação de crise** com **voluntários qualificados**, utilizando correspondência baseada em habilidades (_skill-based volunteering_) e proximidade geográfica. Projetada para integração com o **IBM watsonx Orchestrate** como Skill e com o **watsonx.ai (Granite)** para extração de habilidades a partir de relatos em linguagem natural.
 
-> 🌐 **Ambiente de produção (demo do hackathon):** http://192.241.151.209:8000
-> &nbsp;&nbsp;&nbsp;&nbsp;Painel: http://192.241.151.209:8000/painel &nbsp;|&nbsp;
-> Swagger: http://192.241.151.209:8000/docs &nbsp;|&nbsp;
-> Health: http://192.241.151.209:8000/health
+> 🖥️ **Para ver funcionando:** rode localmente com Docker, seguindo a seção [Como Rodar](#-como-rodar).
 >
 > Push em `main` dispara redeploy automático via GitHub Actions + SSH na VPS (ver [`docs/AUTO_DEPLOY.md`](docs/AUTO_DEPLOY.md)).
 
@@ -134,18 +131,18 @@ docker compose up --build
 
 ### 4. Acesse
 
-| Recurso | Local (`docker compose`) | VPS (produção do hackathon) |
-|---|---|---|
-| Painel web | http://localhost:8000/painel | http://192.241.151.209:8000/painel |
-| Health Check | http://localhost:8000/health | http://192.241.151.209:8000/health |
-| Swagger UI | http://localhost:8000/docs | http://192.241.151.209:8000/docs |
-| ReDoc | http://localhost:8000/redoc | http://192.241.151.209:8000/redoc |
-| OpenAPI JSON | http://localhost:8000/openapi.json | http://192.241.151.209:8000/openapi.json |
-| pgAdmin | http://localhost:5050 | _(não exposto publicamente)_ |
+| Recurso | Local (`docker compose`) |
+|---|---|
+| Painel web | http://localhost:8000/painel |
+| Health Check | http://localhost:8000/health |
+| Swagger UI | http://localhost:8000/docs |
+| ReDoc | http://localhost:8000/redoc |
+| OpenAPI JSON | http://localhost:8000/openapi.json |
+| pgAdmin | http://localhost:5050 |
 
 > **Dica:** o painel detecta a URL da API via `window.location.origin`. Para
-> apontar para outra origem (ex: front local → API VPS), abra o DevTools e rode
-> `localStorage.setItem("matchhelp_api", "http://192.241.151.209:8000")`.
+> apontar para outra origem (ex: front local → API em outro servidor), abra o DevTools e rode
+> `localStorage.setItem("matchhelp_api", "http://<seu-servidor>:8000")`.
 
 ---
 
@@ -156,8 +153,8 @@ Em 4 chamadas você vê o sistema completo funcionando. Defina a base uma única
 ```bash
 # Local
 export API=http://localhost:8000
-# Ou contra a VPS de produção do hackathon
-# export API=http://192.241.151.209:8000
+# Ou contra o seu próprio servidor
+# export API=http://<seu-servidor>:8000
 ```
 
 **1. Popula o banco com 15 voluntários em São Paulo**
