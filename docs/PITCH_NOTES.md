@@ -51,7 +51,7 @@ Crise-Sync **remove a fricção em três pontos**:
 
 ## 4. Demo — roteiro ao vivo
 
-> Tudo rodando em **http://192.241.151.209:8000** (VPS, com auto-deploy desde `main`).
+> Tudo rodando em **http://<seu-servidor>:8000** (VPS, com auto-deploy desde `main`).
 
 | Passo | Ação | O que mostrar |
 |---|---|---|

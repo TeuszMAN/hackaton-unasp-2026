@@ -3,9 +3,9 @@
 //   1. localStorage["matchhelp_api"]   → override manual via DevTools
 //   2. <meta name="matchhelp-api">     → injetado pelo backend ou build
 //   3. window.location.origin          → mesma origem da página (ideal: serve o HTML pelo FastAPI)
-//   4. Fallback hardcoded para a VPS   → garantia de demo mesmo abrindo o HTML local
+//   4. Fallback para a API local        → vale ao abrir o HTML direto do disco
 (function () {
-  const FALLBACK_API = "http://192.241.151.209:8000";
+  const FALLBACK_API = "http://localhost:8000";
 
   function resolveBase() {
     try {

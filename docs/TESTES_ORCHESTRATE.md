@@ -2,7 +2,7 @@
 
 > Use no painel **Preview / Chat** do watsonx Orchestrate.
 > Antes de começar, garanta que o seed está aplicado:
-> `curl -X POST http://192.241.151.209:8000/api/v1/dev/seed-voluntarios-exemplo`
+> `curl -X POST "http://<seu-servidor>:8000/api/v1/dev/seed-voluntarios-exemplo"`
 
 ---
 
@@ -86,8 +86,8 @@ com total de matches, tempo médio, reputação média.
 
 ### Setup (1 vez antes da demo)
 ```bash
-curl -X POST http://192.241.151.209:8000/api/v1/dev/reset
-curl -X POST http://192.241.151.209:8000/api/v1/dev/seed-voluntarios-exemplo
+curl -X POST "http://<seu-servidor>:8000/api/v1/dev/reset"
+curl -X POST "http://<seu-servidor>:8000/api/v1/dev/seed-voluntarios-exemplo"
 ```
 
 ### Mensagem 1 — Triagem
